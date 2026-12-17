@@ -1,0 +1,21 @@
+.git
+.vscode
+**/.idea
+**/node_modules
+**/dist
+**/target
+**/coverage
+**/*.tsbuildinfo
+**/*.log
+backend/src/test
+
+# Keep local credentials and database files out of the build context.
+**/.env
+**/.env.*
+**/.npmrc
+**/application-local.*
+**/application-secrets.*
+**/*.pem
+**/*.p12
+**/*.jks
+**/*.db

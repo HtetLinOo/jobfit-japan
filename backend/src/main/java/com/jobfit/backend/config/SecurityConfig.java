@@ -21,6 +21,8 @@ import java.util.Map;
 @Configuration(proxyBeanMethods = false)
 public class SecurityConfig {
 
+    private static final String[] FRONTEND = {"/", "/index.html", "/assets/**", "/favicon.svg", "/icons.svg"};
+
     @Bean
     SecurityFilterChain securityFilterChain(HttpSecurity http, ObjectMapper json) throws Exception {
         return http
@@ -28,6 +30,8 @@ public class SecurityConfig {
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.IF_REQUIRED))
                 .requestCache(cache -> cache.disable())
                 .authorizeHttpRequests(auth -> auth
+                        .requestMatchers(HttpMethod.GET, FRONTEND).permitAll()
+                        .requestMatchers(HttpMethod.HEAD, FRONTEND).permitAll()
                         .requestMatchers("/api/admin/**").hasRole("ADMIN")
                         .requestMatchers("/api/profile", "/api/matches").hasRole("USER")
                         .requestMatchers(HttpMethod.GET, "/api/jobs", "/api/auth/csrf").permitAll()
