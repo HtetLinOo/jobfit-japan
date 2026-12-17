@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 440" fill="none">
+  <defs>
+    <linearGradient id="mountain" x2="0" y2="1">
+      <stop stop-color="#d8dcff"/>
+      <stop offset="1" stop-color="#e8eaff"/>
+    </linearGradient>
+    <linearGradient id="city" x2="0" y2="1">
+      <stop stop-color="#c7cdfc"/>
+      <stop offset="1" stop-color="#dadeff"/>
+    </linearGradient>
+    <pattern id="windows" width="9" height="12" patternUnits="userSpaceOnUse">
+      <path d="M2 3h4v6H2z" fill="white" opacity=".6"/>
+    </pattern>
+    <pattern id="floors" width="1" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 1h1v3H0z" fill="white" opacity=".55"/>
+    </pattern>
+    <g id="highrise">
+      <path d="M0 0h42v180H0z" fill="url(#city)"/>
+      <path d="M6-6h22v6H6zM0 0h9v180H0z" fill="#bcc4fa"/>
+      <path d="M13 4h26v172H13z" fill="url(#windows)"/>
+    </g>
+    <g id="office">
+      <path d="M0 0h56v160H0z" fill="#cbd1fe"/>
+      <path d="M5 4h46v152H5z" fill="url(#floors)"/>
+      <path d="M40 0h16v160H40z" fill="#a9b2f6" opacity=".45"/>
+    </g>
+    <g id="cloud" stroke="white" stroke-linecap="round">
+      <path d="M0 0h82m-53-9h31m-7 18h59" stroke-width="5"/>
+      <path d="M92 0h8m-71 9h14" stroke-width="3"/>
+    </g>
+    <path id="bird" d="M0 0q7-2 11 3 3-6 11-6" stroke="#a9b2f6" stroke-width="2" stroke-linecap="round"/>
+  </defs>
+
+  <!-- Morning sky and Mount Fuji -->
+  <circle cx="1321" cy="145" r="53" fill="#ffe0e0"/>
+  <use href="#cloud" x="31" y="158"/>
+  <use href="#cloud" transform="translate(316 234) scale(.7)"/>
+  <use href="#cloud" x="1340" y="176"/>
+  <use href="#cloud" transform="translate(968 211) scale(.8)"/>
+  <use href="#bird" x="321" y="128"/>
+  <use href="#bird" transform="translate(290 144) scale(.7)"/>
+  <use href="#bird" transform="translate(1085 116) scale(.85)"/>
+  <use href="#bird" transform="translate(1110 139) scale(.65)"/>
+  <path fill="url(#mountain)" d="M775 358q183-40 269-82c60-28 109-84 123-94l11-1 6 2 10-2 8 1c30 27 65 62 116 87q57 29 122 43v99H775z"/>
+  <path fill="#fff" opacity=".86" d="M1070 262q38-23 97-80l11-1 6 2 10-2 8 1q53 50 83 68l-47-23 24 25-57-42 14 27-25-26-2 13-10-28-22 42 6-25-46 47 24-36-28 19 12-17z"/>
+  <path fill="#dce0ff" d="M0 294q48-5 105-31 105 55 224 37l77-30 326 56 256-54 46 26q89 43 158 17t103-12q78 2 145-45v182H0z"/>
+
+  <!-- Distant rooftops -->
+  <path fill="#d1d6ff" d="M0 317h38v-68h33v103h22v-29h37v-39h31v36h41v26h91v-34h31v-16h17v-53h32v95h19v-25h43v21h611v-49h33v40h46v-27h21v61h29v-32h61v-16h17v34h51v-68h26v41h18v-19h41v56h51v95H0z"/>
+
+  <!-- Tokyo Tower -->
+  <g stroke="#abb4f5" stroke-linejoin="round">
+    <path d="M211 49v55" stroke-width="3" stroke-linecap="round"/>
+    <path d="M208 77h6v26h-6zM205 101h12v12h-12z" fill="#b8bffa"/>
+    <path d="M207 111l-5 44-4 56c-4 55-24 103-57 160h25q45-100 90 0h25c-33-57-53-105-57-160l-4-56-5-44z" stroke-width="4"/>
+    <path d="M202 155h18m-21 41h24m-28 34h32m-38 28h44m-54 28h64m-77 35h90M207 118l12 29h-16l19 45-24 30 35 36-54 28 67 6-99 71m68-245-12 29h16l-19 45 24 30-35 36 54 28-67 6 99 71" stroke-width="2.5"/>
+    <path d="M199 149h24v9h-24zM191 213h40l-3 14h-34zM177 283h68v6h-68z" fill="#acb6f8"/>
+    <path d="M195 218h32m-32 4h32m-24-69h16" stroke="#f8f9ff" stroke-width="2"/>
+  </g>
+
+  <!-- City blocks -->
+  <use href="#office" x="-22" y="290"/>
+  <use href="#highrise" x="71" y="262"/>
+  <use href="#office" x="104" y="341"/>
+  <use href="#highrise" x="274" y="274"/>
+  <use href="#office" x="308" y="317"/>
+  <use href="#highrise" x="405" y="305"/>
+  <use href="#office" x="931" y="328"/>
+  <use href="#highrise" x="1012" y="270"/>
+  <use href="#office" x="1097" y="323"/>
+  <use href="#highrise" x="1167" y="340"/>
+  <use href="#office" x="1228" y="350"/>
+  <use href="#highrise" x="1304" y="296"/>
+  <use href="#office" x="1339" y="326"/>
+  <use href="#highrise" x="1409" y="245"/>
+  <path fill="#bfc6fa" d="M0 391h26v-44h46v45h19v-24h40v26h49v-31h21v24h21v-47h38v62h46v-28h34v-17h43v38h60v-21h554v-7h92v21h46v-19h30v27h34v-26h51v-34h43v53h52v-30h27v-24h30v40h38v65H0z"/>
+  <path fill="url(#windows)" d="M34 352h34v60H34zm194-6h27v65h-27zm120 18h27v52h-27zm910-20h27v64h-27zm119-5h20v70h-20z"/>
+  <path d="M0 392q42-22 83 6 64-20 106 11 61-29 100-13 54-15 103 7 78-19 144 7h421q44-26 89-12 54-23 98 12 64-28 121-6 59-20 90-9 41-29 85-13v58H0z" fill="#b4bcf8"/>
+</svg>

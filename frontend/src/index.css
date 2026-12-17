@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-family: 'Segoe UI', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, sans-serif;
+  }
+
+  body:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-indigo-600;
+  }
+}
+
+@layer components {
+  .page-width {
+    @apply mx-auto max-w-6xl px-4 sm:px-6;
+  }
+
+  .panel {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+  }
+
+  .job-button {
+    @apply inline-flex h-11 items-center justify-center gap-1 rounded-lg px-3 text-sm font-semibold transition-colors;
+    @apply disabled:cursor-wait disabled:opacity-60 sm:h-12 sm:gap-2 sm:px-5 sm:text-base;
+  }
+
+  .job-action {
+    @apply inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-lg border bg-white font-semibold transition-colors;
+  }
+
+  .job-table td {
+    overflow-wrap: anywhere;
+  }
+
+  @media (min-width: 900px) {
+    .job-table-wrap {
+      @apply panel overflow-hidden;
+    }
+
+    .job-table th {
+      @apply bg-indigo-50/60 px-3 py-4 font-semibold text-slate-600 lg:px-4;
+    }
+
+    .job-table td {
+      @apply border-t border-slate-100 px-3 py-6 lg:px-4;
+    }
+
+    .job-table :is(th, td):first-child {
+      @apply pl-5 lg:pl-6;
+    }
+
+    .job-table tbody tr {
+      @apply transition-colors hover:bg-slate-50/70;
+    }
+  }
+
+  @media (max-width: 899.98px) {
+    .job-table {
+      @apply block;
+    }
+
+    .job-table thead {
+      @apply sr-only;
+    }
+
+    .job-table tbody {
+      @apply grid gap-4 sm:grid-cols-2;
+    }
+
+    .job-table tbody tr {
+      @apply panel grid min-w-0 grid-cols-2 items-start gap-3 p-4;
+      grid-template-rows: auto auto 1fr auto;
+    }
+  }
+
+  .auth-page {
+    @apply grid flex-1 place-items-center px-4 pb-16 pt-6 sm:py-6;
+    background:
+      url('./assets/registration-skyline.svg') center bottom / 100% auto no-repeat,
+      linear-gradient(180deg, #f8f9ff 0%, #f4f5ff 60%, #e8eaff 100%);
+  }
+
+  .auth-card {
+    @apply w-full max-w-[512px] rounded-2xl border border-indigo-100/70 bg-white px-5 py-6 min-[375px]:px-6 sm:px-10 sm:py-8;
+    box-shadow: 0 12px 40px rgb(50 46 130 / 7%), 0 2px 8px rgb(50 46 130 / 4%);
+  }
+
+  .auth-button {
+    @apply flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-indigo-600 font-bold tracking-wide text-white shadow-sm;
+    @apply transition-colors hover:bg-indigo-700 active:bg-indigo-800 disabled:cursor-wait disabled:bg-indigo-500;
+  }
+
+  .auth-card input[aria-invalid="true"] {
+    @apply border-rose-500 focus:ring-rose-100;
+  }
+
+  .field-label {
+    @apply mb-2 block text-sm font-semibold text-slate-700;
+  }
+
+  .search-field {
+    @apply h-12 w-full rounded-lg border border-slate-300 bg-white px-3 text-slate-800;
+    @apply focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-100;
+  }
+
+  select.search-field {
+    @apply pl-2 pr-0 text-sm lg:pl-3 lg:text-base;
+  }
+
+  .detail-label {
+    @apply mb-1 flex items-center gap-2 text-xs font-medium text-slate-500 sm:text-sm;
+  }
+
+  .search-icon {
+    @apply relative mb-0.5 mr-0.5 size-3.5 rounded-full border-2 border-current;
+  }
+
+  .search-icon::after {
+    content: '';
+    @apply absolute -bottom-1 -right-1 h-0.5 w-1.5 rotate-45 rounded-full bg-current;
+  }
+
+  .pin-icon {
+    @apply relative hidden size-3.5 -rotate-45 rounded-full rounded-bl-none border-[1.5px] border-current sm:block;
+  }
+
+  .pin-icon::after {
+    content: '';
+    @apply absolute inset-[3px] rounded-full bg-current;
+  }
+
+  .work-icon,
+  .language-icon {
+    @apply relative hidden h-3 w-4 rounded-[3px] border-[1.5px] border-current sm:block;
+  }
+
+  .work-icon::before {
+    content: '';
+    @apply absolute -top-1 left-1/2 h-1 w-2 -translate-x-1/2 rounded-t-sm border border-b-0 border-current;
+  }
+
+  .language-icon::after {
+    content: '';
+    @apply absolute -bottom-0.5 left-0.5 size-1 rotate-45 border-b border-r border-current bg-white;
+  }
+}

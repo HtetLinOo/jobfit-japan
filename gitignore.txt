@@ -1,0 +1,34 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+*.local.env
+application-secrets.*
+*.pem
+*.p12
+*.jks
+
+# Local H2 data
+*.mv.db
+*.trace.db
+*.lock.db
+*.h2.db
+*.temp.db
+
+# Generated files
+node_modules/
+dist/
+target/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Keep the Maven wrapper in source control
+!backend/.mvn/wrapper/maven-wrapper.jar
