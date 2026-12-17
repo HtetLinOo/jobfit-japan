@@ -52,7 +52,7 @@ export default function AdminJobs({ onJobsChanged, onSessionExpired }: AdminJobs
   }
 
   return (
-    <main className="page-width pb-12">
+    <main className="page-width w-full pb-12">
       <div className="flex items-center justify-between gap-2 pb-5 pt-8 sm:pb-7 sm:pt-12">
         <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
           <h1 className="text-2xl font-bold tracking-wide sm:text-3xl">求人管理</h1>

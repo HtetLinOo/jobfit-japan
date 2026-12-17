@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import Footer from './components/Footer'
 import Header from './components/Header'
 import AdminJobs from './pages/AdminJobs'
 import JobList from './pages/JobList'
@@ -127,7 +128,7 @@ function App() {
   }
 
   return (
-    <div className={authPage || hash === '#profile' ? 'flex min-h-svh flex-col' : undefined}>
+    <div className="flex min-h-svh flex-col">
       <Header hash={hash} user={user} loggingOut={loggingOut} onLogout={handleLogout} />
       {sessionError && <p role="alert" className="bg-rose-50 p-3 text-center text-sm text-rose-700">{sessionError}</p>}
       {/* Preserve both the draft filters and the last submitted search. */}
@@ -156,6 +157,7 @@ function App() {
       )}
       {user === null && hash === '#login' && <Login onSuccess={handleLogin} />}
       {user === null && hash === '#register' && <Register />}
+      <Footer />
     </div>
   )
 }
