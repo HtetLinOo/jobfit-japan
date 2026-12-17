@@ -38,7 +38,7 @@ export default function SearchFilter({ locations, skills, onSearch }: SearchFilt
           name="keyword"
           type="search"
           placeholder="職種・会社名・スキルなど"
-          className="search-field scroll-mt-24 placeholder:text-slate-500"
+          className="search-field scroll-mt-8 placeholder:text-slate-500"
         />
       </div>
 

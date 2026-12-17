@@ -15,7 +15,7 @@ export default function Header({ hash, user, loggingOut, onLogout }: HeaderProps
   const link = 'flex h-full items-center justify-center gap-2 border-b-[3px] border-transparent pt-[3px] text-slate-600 hover:text-indigo-800 aria-[current=page]:border-indigo-600 aria-[current=page]:text-indigo-600 sm:px-2'
 
   return (
-    <header className="border-b border-slate-200 bg-white">
+    <header className="sticky top-0 z-20 border-b border-slate-200 bg-white">
       <div className={`page-width relative flex items-center justify-between gap-2 px-3 min-[420px]:px-4 sm:px-6 ${user ? 'h-[104px] pb-11 md:h-[72px] md:pb-0' : 'h-16 sm:h-[72px]'}`}>
         <a href="#jobs" className="flex shrink-0 items-center gap-1.5 whitespace-nowrap text-sm font-bold tracking-tight min-[375px]:text-base min-[420px]:gap-2.5 min-[420px]:text-xl sm:text-2xl">
           <span

@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    @apply scroll-pt-28 md:scroll-pt-20;
+  }
+
   body {
     @apply bg-slate-50 text-slate-900 antialiased;
     font-family: 'Segoe UI', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, sans-serif;
